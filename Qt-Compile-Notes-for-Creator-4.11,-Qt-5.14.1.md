@@ -5,18 +5,22 @@
 
 # Required Libraries  
 ## Gumbo Parser
-https://github.com/lagner/QGumboParser
+https://github.com/lagner/QGumboParser  
 https://github.com/google/gumbo-parser
 
 ## Qt SVG Add on (Moved out of core modules in 5.14)
-1. Compile Qt SVG Add on
-* Cloned from: (https://github.com/qt/qtsvg/releases)
-  * Get release for version of Qt being used.
+[Instructions](https://stackoverflow.com/questions/54097920/how-to-install-or-add-qt-qtsvg-module-to-the-statically-built-qt-framework)
 
-Used .pro file in git repo to open in Qt and then built release version for Windows MinGW.
-Copied compiled folders (lib, bin, etc.) to QtCreater directory - C:\Qt\Tools\QtCreator
+Summary:
+1. Compile Qt SVG Add on
+* Cloned from: https://github.com/qt/qtsvg/releases
+  * Get release for version of Qt being used.
+  * Used .pro file in git repo to open in Qt and then built release version for Windows MinGW kit
+2. Install to Qt Environment
+* Copied compiled folders (lib, bin, etc.) to QtCreater directory - `C:\Qt\Tools\QtCreator`
+3. Add `svg` to .pro file at `QT += core gui network xml svg`
 Instructions here: (https://stackoverflow.com/questions/54097920/how-to-install-or-add-qt-qtsvg-module-to-the-statically-built-qt-framework)
-Also, had to add to .pro file at `QT += core gui network xml svg`
+
 
 
 https://doc.qt.io/qt-5/android-openssl-support.html
