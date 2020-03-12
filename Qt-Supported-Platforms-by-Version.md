@@ -12,4 +12,6 @@
 
 Need iOS 7 for iPhone 4+ ([Qt 5.8](https://doc.qt.io/archives/qt-5.8/supported-platforms.html), unsupported)
 
+[Initial and Maximum iOS by Device](https://en.wikipedia.org/wiki/List_of_iOS_devices)
+
 
