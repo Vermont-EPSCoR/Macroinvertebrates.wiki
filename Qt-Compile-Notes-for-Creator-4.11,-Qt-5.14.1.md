@@ -19,7 +19,8 @@ Summary:
 2. Install to Qt Environment
 * Copied compiled folders (lib, bin, etc.) to QtCreater directory - `C:\Qt\Tools\QtCreator`
 3. Add `svg` to .pro file at `QT += core gui network xml svg`
-Instructions here: (https://stackoverflow.com/questions/54097920/how-to-install-or-add-qt-qtsvg-module-to-the-statically-built-qt-framework)
+
+## SSL (for Android, required with API move to https)
 
 
 
