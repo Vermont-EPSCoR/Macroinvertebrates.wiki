@@ -18,7 +18,7 @@ Used OpenSSL 1.1.1d
 Needed NDK for Linux to compile SSL for Android (OpenSSL make was configured for Linux)
   Older NDK: https://developer.android.com/ndk/downloads/older_releases
 
-Android Gradle plugin and Gradle version (5.1.1) were out of sync (https://developer.android.com/studio/releases/gradle-plugin).  Also, needed to add google() repo. Fixed by...
+Android Gradle plugin (3.4.1) and Gradle version (5.1.1) were out of sync (https://developer.android.com/studio/releases/gradle-plugin).  Also, needed to add google() repo. Fixed by...
 
 Refresh default Android build files.  Project... Build... Build Android APK... Create Templates
 
