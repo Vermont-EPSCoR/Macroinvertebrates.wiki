@@ -1,6 +1,5 @@
 # Getting Started  
-[Qt Android Development Requirements](https://doc.qt.io/qtcreator/creator-developing-android.html)
-
+[Qt Android Development Requirements](https://doc.qt.io/qtcreator/creator-developing-android.html)  
 [Qt for Android - Building from Source](https://doc.qt.io/qt-5/android-building.html) -- But probably want to download the installer instead
 
 # Required Libraries  
