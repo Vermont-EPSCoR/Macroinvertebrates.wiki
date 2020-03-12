@@ -1,11 +1,18 @@
-Qt Android Development Requirements: https://doc.qt.io/qtcreator/creator-developing-android.html
-https://doc.qt.io/qt-5/android-building.html -- But probably want to download installer instead
+# Getting Started  
+[Qt Android Development Requirements](https://doc.qt.io/qtcreator/creator-developing-android.html)
 
+[Qt for Android - Building from Source](https://doc.qt.io/qt-5/android-building.html) -- But probably want to download installer instead
+
+# Required Libraries  
+## Gumbo Parser
 https://github.com/lagner/QGumboParser
 https://github.com/google/gumbo-parser
 
-Had to compile Qt SVG Add on.
-Cloned from: https://github.com/qt/qtsvg/releases -- Get release for version of Qt being used.
+## Qt SVG Add on (Moved out of core modules in 5.14)
+1. Compile Qt SVG Add on
+* Cloned from: (https://github.com/qt/qtsvg/releases)
+  * Get release for version of Qt being used.
+
 Used .pro file in git repo to open in Qt and then built release version for Windows MinGW.
 Copied compiled folders (lib, bin, etc.) to QtCreater directory - C:\Qt\Tools\QtCreator
 Instructions here: (https://stackoverflow.com/questions/54097920/how-to-install-or-add-qt-qtsvg-module-to-the-statically-built-qt-framework)
