@@ -1,7 +1,7 @@
 # Getting Started  
 [Qt Android Development Requirements](https://doc.qt.io/qtcreator/creator-developing-android.html)
 
-[Qt for Android - Building from Source](https://doc.qt.io/qt-5/android-building.html) -- But probably want to download installer instead
+[Qt for Android - Building from Source](https://doc.qt.io/qt-5/android-building.html) -- But probably want to download the installer instead
 
 # Required Libraries  
 ## Gumbo Parser
@@ -21,24 +21,21 @@ Summary:
 3. Add `svg` to .pro file at `QT += core gui network xml svg`
 
 ## SSL (for Android, required with API move to https)
+[General Instructions](https://doc.qt.io/qt-5/android-openssl-support.html)  
+[Script for Android Compilation](https://github.com/KDAB/android_openssl)
+* Used OpenSSL 1.1.1d
+* Needed NDK for Linux to compile SSL for Android (OpenSSL make was configured for Linux)
+ * Older NDK: https://developer.android.com/ndk/downloads/older_releases
 
+# Android Compile Issues
+* Android [Gradle plugin](https://developer.android.com/studio/releases/gradle-plugin) (3.4.1) and Gradle version (5.1.1) were out of sync.
+* Also, needed to add google() repo
+ * Refresh default Android build files.  Project... Build... Build Android APK... Create Templates
 
-
-https://doc.qt.io/qt-5/android-openssl-support.html
-https://github.com/KDAB/android_openssl
-Used OpenSSL 1.1.1d
-Needed NDK for Linux to compile SSL for Android (OpenSSL make was configured for Linux)
-  Older NDK: https://developer.android.com/ndk/downloads/older_releases
-
-Android Gradle plugin (3.4.1) and Gradle version (5.1.1) were out of sync (https://developer.android.com/studio/releases/gradle-plugin).  Also, needed to add google() repo. Fixed by...
-
-Refresh default Android build files.  Project... Build... Build Android APK... Create Templates
+# Misc Tips
 
 An APK is a .zip file...
 
 Tip: Always run gradlew lint (or gradlew.bat lint on Windows) command in the build directory after any Android-related changes and look into HTML report file produced by this tool. It warns about many potential issues and inconsistencies (manifest issues, API version mismatches, invalid and unused resources, localization issues, general programming errors in your Android-related Java code, obsolete dependencies, and so on, and so on). Very useful.
-
-https://doc.qt.io/
-https://doc.qt.io/archives/qt-5.10/supported-platforms.html
 
 https://doc.qt.io/qtcreator/creator-developing-ios.html#specifying-supported-ios-versions
