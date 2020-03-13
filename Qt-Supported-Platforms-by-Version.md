@@ -6,7 +6,7 @@
 * Android API 16+ (4.1.x+), 32-bit only
 * iOS 11, 12 - Xcode 10 - iPhone 5s+
 
-**[5.9 (LTS)](https://doc.qt.io/qt-5.9/supported-platforms.html.)**
+**[5.9 (LTS)](https://doc.qt.io/qt-5.9/supported-platforms.html)**
 * Android API 16+ (4.1.x+), 32-bit only - Needs GCC compiler, so older NDK
 * iOS 8, 9, 10 - Xcode > 7.2.1? - MacOS 10.10 - iPhone 5+  
 
