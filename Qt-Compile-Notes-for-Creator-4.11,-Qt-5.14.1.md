@@ -25,11 +25,13 @@ Summary:
 * Used OpenSSL 1.1.1d
 * Needed NDK r21 for Linux to compile SSL for Android (OpenSSL make was configured for Linux)
  * Older NDK: https://developer.android.com/ndk/downloads/older_releases
+ * Finally found success with the compile on Windows 10 using Windows Subsystem for Linux, Ubuntu. Probably would have been quicker just using Linux.
 
 # Android Compile Issues
 * Android [Gradle plugin](https://developer.android.com/studio/releases/gradle-plugin) (3.4.1) and Gradle version (5.1.1) were out of sync.
 * Also, needed to add google() repo
- * Refresh default Android build files.  Project... Build... Build Android APK... Create Templates
+* A refresh of the Qt default Android build files fixed both of these issues
+ * Project... Build... Build Android APK... Create Templates
 
 # Misc Tips
 
