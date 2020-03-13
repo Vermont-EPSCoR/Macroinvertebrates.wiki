@@ -23,7 +23,7 @@ Summary:
 [General Instructions](https://doc.qt.io/qt-5/android-openssl-support.html)  
 [Script for Android Compilation](https://github.com/KDAB/android_openssl)
 * Used OpenSSL 1.1.1d
-* Needed NDK for Linux to compile SSL for Android (OpenSSL make was configured for Linux)
+* Needed NDK r21 for Linux to compile SSL for Android (OpenSSL make was configured for Linux)
  * Older NDK: https://developer.android.com/ndk/downloads/older_releases
 
 # Android Compile Issues
